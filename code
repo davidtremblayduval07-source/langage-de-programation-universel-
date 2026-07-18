@@ -1,0 +1,20 @@
+[RACINE DU SYSTÈME]
+       │
+       ├─── ⬜ (1er Caractère : Catégorie Système - 64 possibilités au total)
+       │     │
+       │     ├─── ⬜ (2e Caractère) ─── [Se divise en 4] ─── [Se divise en 4 -> 16 combinaisons]
+       │     ├─── ▲ (2e Caractère) ─── [Se divise en 4] ─── [Se divise en 4 -> 16 combinaisons]
+       │     ├─── ◯ (2e Caractère) ─── [Se divise en 4] ─── [Se divise en 4 -> 16 combinaisons]
+       │     └─── ❌ (2e Caractère) ─── [Se divise en 4] ─── [Se divise en 4 -> 16 combinaisons]
+       │
+       ├─── ▲ (1er Caractère : Catégorie Géométrie - 64 possibilités au total)
+       │     │
+       │     └─── [Se divise de la même manière en 4 branches, puis 16, puis 64...]
+       │
+       ├─── ◯ (1er Caractère : Catégorie Mémoire/Données - 64 possibilités au total)
+       │     │
+       │     └─── [Se divise de la même manière en 4 branches, puis 16, puis 64...]
+       │
+       └─── ❌ (1er Caractère : Catégorie Logique/Fin - 64 possibilités au total)
+             │
+             └─── [Se divise de la même manière en 4 branches, puis 16, puis 64...]
